@@ -11,7 +11,8 @@
       font-family: Arial, sans-serif;
       margin: 0;
       line-height: 1.5;
-      color: #111;
+      color: #172b3b;
+      background: #f5f7fa;
     }
 
     header,
@@ -41,7 +42,14 @@
       margin-right: 14px;
     }
 
+    * { box-sizing: border-box; }
+    a { color: #185a86; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #0b79b7; outline-offset: 4px; }
+    h2, h3 { color: #17334d; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    @media (max-width: 600px) { header, main, footer { padding: 18px !important; } }
     .card {
+      background: #fff;
       border: 1px solid #e6e6e6;
       border-radius: 12px;
       padding: 16px;
@@ -72,7 +80,7 @@
     <h1>Britney Martinez</h1>
 
     <p class="subtitle">
-      Cybersecurity (B.B.A.) | Security+ | SOC / Incident Response • Network Analysis • AI Evaluation
+      B.B.A. in Cybersecurity | Security+ | Enterprise IT • Security Operations • Penetration Testing Labs
     </p>
 
     <p class="links">
@@ -101,9 +109,10 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        Resume (PDF)
+        Updated Résumé (PDF)
       </a>
     </p>
+    <nav aria-label="Portfolio sections"><a href="#experience">Experience</a><a href="#education">Education</a><a href="#training">Certifications</a><a href="#projects">Projects</a><a href="#community">Community</a><a href="#skills">Skills</a></nav>
   </header>
 
   <main>
@@ -113,19 +122,27 @@
       <h2>About</h2>
 
       <p>
-        I’m a recent Cybersecurity (B.B.A.) graduate pursuing entry-level
-        SOC Analyst / Incident Response / Security Operations roles. I have
-        hands-on experience with SOC alert triage, alert reporting and escalation,
-        host hardening, log review, network traffic analysis, and web application
-        security testing in structured lab environments. I document findings with
-        clear methodology, evidence-based reasoning, and actionable reporting.
+        I hold a B.B.A. in Cybersecurity from UT San Antonio (Cum Laude, GPA 3.7) and am CompTIA Security+ certified. I bring five years of security operations experience, including leadership of 20+ officers, and hands-on enterprise IT field support. My interests include security operations, networking, system administration and penetration testing. My technical projects are performed in authorized lab environments.
       </p>
     </section>
 
 
+    <section class="card" id="experience">
+      <h2>Professional Experience</h2>
+      <h3>Contract IT Field Technician (On-Call)</h3>
+      <p class="meta">Land &amp; Sea Electronics / New Era Technology | Aug 2026 – Present</p>
+      <ul><li>Supported enterprise network equipment maintenance and coordinated router power-supply diagnostics with a remote network engineer.</li><li>Documented hardware, equipment connections and cable labels; completed ChekHub service tickets.</li><li>Received training in workstation connectivity, device setup and issue triage.</li></ul>
+      <h3>Assistant Director of Security</h3>
+      <p class="meta">Professional Security Consultants, Inc. | Jan 2022 – Present</p>
+      <ul><li>Lead 20+ security officers, coordinate incident response and communicate operational updates to stakeholders.</li><li>Assess operational and access-control risks, coordinate vendor follow-up and escalate unresolved issues.</li><li>Review incident reports, after-action documentation and patrol compliance.</li></ul>
+    </section>
+    <section class="card" id="education">
+      <h2>Education</h2><p><strong>UT San Antonio — B.B.A. in Cybersecurity</strong></p>
+      <p class="meta">December 2025 | Cum Laude | GPA: 3.7</p>
+    </section>
     <!-- CERTIFICATIONS -->
     <section class="card">
-      <h2>Certifications & Training</h2>
+      <h2 id="training">Certifications & Training</h2>
 
       <ul>
         <li>
@@ -133,6 +150,9 @@
           valid through July 2029
         </li>
 
+        <li>
+          <strong>CompTIA Network+ (N10-009)</strong> — In progress
+        </li>
         <li>
           <strong>TryHackMe — SOC Level 1 Learning Path (In Progress)</strong> —
           completed foundational modules in alert triage, alert reporting and
@@ -193,9 +213,12 @@
 
     <!-- FEATURED PROJECTS -->
     <section class="card">
-      <h2>Featured Projects</h2>
+      <h2 id="projects">Featured Projects</h2>
 
 
+      <h3>Active Directory Administration (Windows Lab)</h3>
+      <p class="meta">Skills: Windows, identity and access management, Active Directory</p>
+      <ul><li>Configured security groups, domain joins and delegated password resets in a Windows lab.</li></ul>
       <!-- NETWORK BREACH -->
       <h3>
         <a href="./projects/network-breach-analysis.html">
@@ -391,7 +414,7 @@
       <h3>AI Evaluation Contractor — Handshake AI</h3>
 
       <p class="meta">
-        Remote | Aug 2026 – Present
+        Remote | Aug 2026 – Nov 2026
       </p>
 
       <h3>Project Seal — AI Research & Evaluation</h3>
@@ -434,35 +457,39 @@
 
       <ul>
         <li>
-          Evaluate AI-generated text, image, audio, and multimodal outputs
+          Evaluated AI-generated text, image, audio, and multimodal outputs
           using structured quality-assurance criteria.
         </li>
 
         <li>
-          Review model outputs for instruction following, factual accuracy,
+          Reviewed model outputs for instruction following, factual accuracy,
           naturalness, reference preservation, and AI-generated artifacts.
         </li>
 
         <li>
-          Compare model responses across multiple evaluation dimensions and
+          Compared model responses across multiple evaluation dimensions and
           identify subtle quality, consistency, and content failures.
         </li>
 
         <li>
-          Apply detailed evaluation standards consistently to support reliable
+          Applied detailed evaluation standards consistently to support reliable
           AI training and quality-control workflows.
         </li>
       </ul>
     </section>
 
 
+    <section class="card" id="community">
+      <h2>Community &amp; Professional Development</h2>
+      <ul><li><strong>Alamo Cybersecurity Exposition (ACE)</strong> — Capture the Flag volunteer, scheduled December 8, 2026.</li><li><strong>Rowdy CyberCon</strong> — Supported event operations and assisted attendees, November 2026.</li><li><strong>Shelter Paws</strong> — Animal companionship and socialization, October 2026 – Present.</li><li><strong>Meals on Wheels San Antonio</strong> — Meal delivery and community service, October 2026 – Present.</li></ul>
+    </section>
     <!-- SKILLS -->
     <section class="card">
-      <h2>Skills</h2>
+      <h2 id="skills">Skills</h2>
 
       <ul>
         <li>
-          SOC alert prioritization and triage, true/false positive classification,
+          SOC lab practice: alert prioritization and triage, true/false positive classification,
           alert reporting, L1-to-L2 escalation, and basic SIEM workflow
         </li>
 
@@ -481,11 +508,11 @@
         </li>
 
         <li>
-          Windows + Linux fundamentals, security hardening, virtualization
+          Microsoft Windows 10/11, Microsoft 365, Active Directory administration (labs), Linux, security hardening and virtualization
         </li>
 
         <li>
-          Network analysis concepts: PCAP review, protocols, traffic patterns
+          Networking: TCP/IP, DNS, DHCP, VPN, PCAP review and traffic analysis
         </li>
 
         <li>
