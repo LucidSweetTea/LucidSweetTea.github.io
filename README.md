@@ -6,14 +6,14 @@ Security+ certified cybersecurity graduate with enterprise IT field service and 
 
 ## Professional Experience
 - **Contract IT Field Technician (On-Call)** — Land & Sea Electronics / New Era Technology, Aug 2026–Present. Enterprise network equipment maintenance support, hardware documentation, ChekHub ticketing and coordination with remote engineers.
-- **Assistant Director of Security** — Professional Security Consultants, Jan 2022–Present. Lead 20+ officers, coordinate incident response, review operational compliance and communicate with stakeholders.
+- **Assistant Director of Security** — Professional Security Consultants, Oct 2021–Present. Lead 20+ officers, coordinate incident response, review operational compliance and communicate with stakeholders.
 - **AI Evaluation Contractor** — Handshake AI, Aug–Nov 2026. Evaluated AI outputs against quality criteria and documented findings.
   - **Project Seal:** Research-intensive prompt evaluation, authoritative-source verification, reasoning and reproducible error documentation.
   - **Project Hedgehog:** Rubric-based text, image, audio and multimodal evaluation.
   - **Project Lizard v3:** AI evaluation contributions; received positive feedback for quality and consistency before the project pause.
 
 ## Community & Professional Development
-- Alamo Cybersecurity Exposition — Capture the Flag volunteer, scheduled December 8, 2026.
+- Alamo Cybersecurity Exposition — Capture the Flag (CTF) volunteer — supported competition operations and participant assistance, December 2026.
 - Rowdy CyberCon — event operations volunteer, November 2026.
 - Shelter Paws and Meals on Wheels San Antonio — October 2026–Present.
 
