@@ -15,27 +15,24 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 6584 >>
+<< /Length 6320 >>
 stream
 BT /F2 19 Tf 1 0 0 1 204 764 Tm (BRITNEY MARTINEZ) Tj ET
 BT /F2 10 Tf 1 0 0 1 100 743 Tm (INFORMATION TECHNOLOGY | CYBERSECURITY | SECURITY OPERATIONS) Tj ET
 BT /F1 9 Tf 1 0 0 1 160 731 Tm (San Antonio, TX | \(915\) 262-5659 | britneymartinez571@gmail.com) Tj ET
 BT /F1 9 Tf 1 0 0 1 103 720 Tm (LinkedIn: linkedin.com/in/britney-martinez-b9819b1a9 | GitHub: github.com/LucidSweetTea) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 705 Tm (PROFESSIONAL SUMMARY) Tj ET
-0.65 G 0.4 w 36 700 m 576 700 l S 0 G
 BT /F1 9 Tf 1 0 0 1 36 690 Tm (Security+ certified cybersecurity graduate with hands-on enterprise IT field service and five years of security) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 679 Tm (operations experience, including team leadership, incident coordination and compliance. Practical training in Windows) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 668 Tm (system administration, networking, Linux and security analysis. Skilled in technical documentation, escalation and) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 657 Tm (stakeholder communication.) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 642 Tm (TECHNICAL SKILLS) Tj ET
-0.65 G 0.4 w 36 637 m 576 637 l S 0 G
 BT /F1 9 Tf 1 0 0 1 36 627 Tm (Systems & administration: Microsoft Windows 10/11, Microsoft 365, Active Directory administration \(labs\), Linux \(Kali\),) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 616 Tm (system hardening \(labs\)) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 605 Tm (Networking & security: TCP/IP, DNS, DHCP, VPN, Wireshark, Nmap, packet analysis, vulnerability assessment \(labs\)) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 594 Tm (IT operations & AI: Enterprise field support, ChekHub ticketing, issue triage training, Python scripting \(practice\),) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 583 Tm (Visual Studio Code, ChatGPT-assisted coding and technical documentation, AI output evaluation) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 568 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-0.65 G 0.4 w 36 563 m 576 563 l S 0 G
 BT /F2 9 Tf 1 0 0 1 36 553 Tm (Contract IT Field Technician \(On-Call\) | Aug 2026 - Present) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 542 Tm (Land & Sea Electronics / New Era Technology | San Antonio, TX) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 531 Tm (- Supported enterprise network equipment maintenance at a financial-services site, coordinating with a remote network) Tj ET
@@ -57,7 +54,6 @@ BT /F1 9 Tf 1 0 0 1 36 366 Tm (Handshake AI | Remote) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 355 Tm (- Evaluated AI-generated outputs against defined quality criteria, identified errors and documented findings for) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 344 Tm (review.) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 329 Tm (HANDS-ON TECHNICAL PROJECTS) Tj ET
-0.65 G 0.4 w 36 324 m 576 324 l S 0 G
 BT /F1 9 Tf 1 0 0 1 36 314 Tm (Active Directory Administration | Configured security groups, domain joins and delegated password resets in a Windows) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 303 Tm (lab.) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 292 Tm (Network Breach Analysis | Analyzed packet captures in Wireshark, identified suspicious activity and documented) Tj ET
@@ -66,12 +62,10 @@ BT /F1 9 Tf 1 0 0 1 36 270 Tm (Windows Host Hardening | Reviewed security contro
 BT /F1 9 Tf 1 0 0 1 36 259 Tm (Hack The Box Security Assessment | Used Kali Linux and Nmap for authorized service enumeration and vulnerability) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 248 Tm (assessment; documented methods and sanitized evidence.) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 233 Tm (EDUCATION & CERTIFICATIONS) Tj ET
-0.65 G 0.4 w 36 228 m 576 228 l S 0 G
 BT /F1 9 Tf 1 0 0 1 36 218 Tm (UT San Antonio | B.B.A. in Cybersecurity; Cum Laude, GPA 3.7 | Dec 2025) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 207 Tm (CompTIA Security+ \(SY0-701\) | Jul 2026 - Jul 2029 \(valid\)) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 196 Tm (CompTIA Network+ \(N10-009\) | In progress) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 181 Tm (VOLUNTEER EXPERIENCE) Tj ET
-0.65 G 0.4 w 36 176 m 576 176 l S 0 G
 BT /F2 9 Tf 1 0 0 1 36 166 Tm (Alamo Cybersecurity Exposition \(ACE\) - CTF Volunteer | Dec 2026) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 155 Tm (- Supported Capture the Flag competition operations, participant assistance and cybersecurity community engagement.) Tj ET
 BT /F2 9 Tf 1 0 0 1 36 144 Tm (Rowdy CyberCon | Nov 2026) Tj ET
@@ -81,7 +75,6 @@ BT /F1 9 Tf 1 0 0 1 36 111 Tm (- Provide animal companionship and socialization 
 BT /F2 9 Tf 1 0 0 1 36 100 Tm (Meals on Wheels San Antonio | Oct 2026 - Present) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 89 Tm (- Deliver meals to homebound residents and provide respectful, compassionate interaction.) Tj ET
 BT /F2 10 Tf 1 0 0 1 36 74 Tm (KEYWORDS) Tj ET
-0.65 G 0.4 w 36 69 m 576 69 l S 0 G
 BT /F1 9 Tf 1 0 0 1 36 59 Tm (Cybersecurity | IT Support | System Administration | Windows | Active Directory | Linux | Network Security | Incident) Tj ET
 BT /F1 9 Tf 1 0 0 1 36 48 Tm (Response Coordination | Security Compliance | AI-Assisted Development | Technical Documentation) Tj ET
 endstream
@@ -98,5 +91,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-7031
+6767
 %%EOF
