@@ -2,7 +2,7 @@
 
 Security+ certified cybersecurity graduate with enterprise IT field service and five years of security operations experience. B.B.A. in Cybersecurity, UT San Antonio (Cum Laude, GPA 3.7, December 2025). Interested in cybersecurity operations, system administration, networking and penetration testing.
 
-[**Résumé (PDF)**](./BMartinez-Resume.pdf) | [**Portfolio**](https://lucidsweettea.github.io/) | [**LinkedIn**](https://www.linkedin.com/in/britney-martinez-b9819b1a9/)
+[**Résumé (PDF)**](./B_Martinez_Resume.pdf) | [**Portfolio**](https://lucidsweettea.github.io/) | [**LinkedIn**](https://www.linkedin.com/in/britney-martinez-b9819b1a9/)
 
 ## Professional Experience
 - **Contract IT Field Technician (On-Call)** — Land & Sea Electronics / New Era Technology, Aug 2026–Present. Enterprise network equipment maintenance support, hardware documentation, ChekHub ticketing and coordination with remote engineers.
